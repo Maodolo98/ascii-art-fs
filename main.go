@@ -47,20 +47,19 @@ func main() {
 	Alaligne(text)
 	mot := os.Args[2]
 
-	tab:=[]string{"standard","shadow","thinkertoy"}
-	var test bool=false
-	for _,x:=range(tab){
-		if x==mot{
-			test=true
+	tab := []string{"standard", "shadow", "thinkertoy"}
+	var test bool = false
+	for _, x := range tab {
+		if x == mot {
+			test = true
 		}
 	}
-	if !test{
+	if !test {
 		fmt.Println("fichier inexistant")
 		return
 	}
 
-	dict, _ := Read("standard.txt")
+	dict, _ := Read(mot + ".txt")
 	PrintArt(text, dict)
 
 }
-
