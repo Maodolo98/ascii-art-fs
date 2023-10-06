@@ -12,7 +12,7 @@ func PrintArt(s string, tab map[rune][]string) {
 
 		if line == "" {
 			fmt.Println()
-			break
+			continue
 		}
 		//verify if line is vide
 
