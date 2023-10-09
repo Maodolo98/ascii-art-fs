@@ -8,7 +8,7 @@ import (
 func main() {
 
 	if len(os.Args) != 3 {
-		fmt.Println("Usage: go run ascii_art.go <text>")
+		fmt.Println("Usage: go run . [STRING] [BANNER]")
 		return
 	}
 
