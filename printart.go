@@ -16,7 +16,7 @@ func PrintArt(s string, tab map[rune][]string) {
 		}
 		ma := []rune(s)
 		if len(ma) != len(s) {
-			fmt.Println("les caracteres ne sont prises en compte")
+			fmt.Println("les caracteres speciaux ne sont prises en compte")
 			return
 		}
 		//Parcour chaque ligne d map avec comme taille max 8
