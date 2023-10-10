@@ -8,7 +8,8 @@ import (
 func main() {
 
 	if len(os.Args) != 3 {
-		fmt.Println("Usage: go run . [STRING] [BANNER]")
+		fmt.Println("Usage: go run . [STRING] [BANNER]\n")
+		fmt.Println("EX: go run . something standard")
 		return
 	}
 
@@ -24,7 +25,8 @@ func main() {
 		}
 	}
 	if !test {
-		fmt.Println("fichier inexistant")
+		fmt.Println("Usage: go run . [STRING] [BANNER]\n")
+		fmt.Print("EX: go run . something standard")
 		return
 	}
 
